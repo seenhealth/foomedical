@@ -28,7 +28,7 @@
     "@mantine/core": "7.6.2",
     "@mantine/hooks": "7.6.2",
     "@mantine/notifications": "7.6.2",
-    "@medplum/core": "3.0.11",
+    "@medplum/core": "5.1.6",
     "@medplum/eslint-config": "3.0.11",
     "@medplum/fhirtypes": "3.0.11",
     "@medplum/mock": "3.0.11",
